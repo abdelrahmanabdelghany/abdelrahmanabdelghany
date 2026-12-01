@@ -1,22 +1,26 @@
-<h1 align="center">Abdelrahman Abdelghany</h1>
 <p align="center">
-  <b>Software Engineer</b> · AI agents &amp; MCP · marketplace integrations · full-stack SaaS<br>
-  Cairo, Egypt
+  <img src="assets/banner.svg" alt="Abdelrahman Abdelghany — Software Engineer: AI agents & MCP, marketplace integrations, full-stack SaaS" width="100%">
 </p>
+
 <p align="center">
-  <a href="https://www.linkedin.com/in/abdelrahman-abdelghany">LinkedIn</a> ·
-  <a href="mailto:Abdelrahman.abdelghany.22@gmail.com">Email</a>
+  <a href="https://github.com/abdelrahmanabdelghany">
+    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=20&duration=3000&pause=1200&color=5EEAD4&center=true&vCenter=true&width=640&lines=Building+AI+agents+that+operate+a+real+ERP;MCP+server+%E2%86%92+live+business+data%2C+safely;12+marketplace+integrations%2C+one+system;Django+%C2%B7+FastAPI+%C2%B7+React+%C2%B7+Google+Cloud" alt="Building AI agents that operate a real ERP · MCP server to live business data · 12 marketplace integrations · Django, FastAPI, React, Google Cloud">
+  </a>
+</p>
+
+<p align="center">
+  <a href="https://www.linkedin.com/in/abdelrahman-abdelghany"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"></a>
+  <a href="mailto:Abdelrahman.abdelghany.22@gmail.com"><img src="https://img.shields.io/badge/Email-111827?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"></a>
 </p>
 
 ---
 
 I build production software for **EasyESuite**, a multi-tenant ERP used by buying groups and multi-channel e-commerce sellers.
-I started and own its **AI service and MCP server**, I've shipped integrations with **12+ marketplaces**, and I built its **accounting reports**.
-I work across the stack: Django and FastAPI on the back end, React and TypeScript on the front end, on Google Cloud.
+I started and own its **AI service and MCP server**, I've shipped integrations with **12 marketplaces**, and I built its **accounting reports**.
 
-**Now:** Software Engineer at Acksession, since April 2025
+**Now:** Software Engineer at Acksession · since April 2025
 
-## Selected work
+## ✦ Selected work
 
 <table>
   <tr>
@@ -55,15 +59,18 @@ I work across the stack: Django and FastAPI on the back end, React and TypeScrip
 
 Also: rolled out policy-based authorization (Cerbos) across 10+ backend modules, with route- and UI-level protection and generated permission tests.
 
-## Tech
+## ✦ Tech
 
-**Languages:** Python · TypeScript / JavaScript · C++<br>
-**Backend:** Django · Django REST Framework · FastAPI · Celery · PostgreSQL · Redis · Firestore · REST &amp; GraphQL APIs<br>
+<p>
+  <img src="assets/tech.svg" alt="Python, TypeScript, JavaScript, C++, Django, FastAPI, React, PostgreSQL, Redis, Google Cloud, Firebase, Docker, GitHub Actions, PyTorch" height="44">
+</p>
+
 **AI:** Pydantic AI · MCP · OpenAI · Google Gemini · computer vision (PyTorch, ControlNet)<br>
-**Frontend:** React · TypeScript · Ant Design<br>
-**Cloud:** Google Cloud (Cloud Run, Cloud Functions, Firestore) · Docker · CI/CD · Cerbos
+**Also:** Django REST Framework · Celery · Firestore · REST &amp; GraphQL APIs · Ant Design · Cerbos · CI/CD
 
-## Experience
+<details>
+<summary><b>Experience &amp; education</b></summary>
+<br>
 
 | Role | Where | When |
 |---|---|---|
@@ -74,12 +81,19 @@ Also: rolled out policy-based authorization (Cerbos) across 10+ backend modules,
 
 **Education:** B.Sc. Systems and Biomedical Engineering, Cairo University, 2023 (Very Good with Honors)
 
-## Open source and earlier projects
+</details>
+
+<details>
+<summary><b>Open source &amp; earlier projects</b></summary>
+<br>
 
 - [path_length_analysis](https://github.com/mabrains/path_length_analysis): measures and optimizes path lengths in resistive and photonic circuit layouts (Mabrains)
+- [Mabrains-Task-Transistor-Drain-Current-Prediction](https://github.com/abdelrahmanabdelghany/Mabrains-Task-Transistor-Drain-Current-Prediction): ML model predicting NMOS transistor drain current from simulated device data
 - [Fellowship.ai_CV_Challenge](https://github.com/abdelrahmanabdelghany/Fellowship.ai_CV_Challenge): computer vision work from the Fellowship.AI program
 - [spotify-skip-prediction](https://github.com/abdelrahmanabdelghany/spotify-skip-prediction-heroku-hosted-django-app): skip prediction from audio and user features, served as a Django app
 - [SBME_CV_ImageEditor](https://github.com/abdelrahmanabdelghany/SBME_CV_ImageEditor): image processing editor in Python
 - [Digital_Filter_web_Application_DSP](https://github.com/abdelrahmanabdelghany/Digital_Filter_web_Application_DSP): interactive digital filter design in the browser
 
-<sub>Work projects are described at a high level. The company code is private, and the images use demo data.</sub>
+</details>
+
+<p align="center"><sub>Work projects are described at a high level. The company code is private, and the images use demo data.</sub></p>
